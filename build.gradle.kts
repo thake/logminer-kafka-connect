@@ -5,7 +5,7 @@ plugins {
     signing
     idea
     distribution
-    id("net.researchgate.release") version "3.0.2"
+    id("net.researchgate.release") version "3.2.0"
     id("com.github.ben-manes.versions") version "0.42.0"
 }
 
